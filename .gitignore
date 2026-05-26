@@ -1,0 +1,9 @@
+.terraform/
+*.tfstate
+*.tfstate.backup
+terraform.tfvars
+
+service-account-key.json
+.env
+.keys/
+*.json
